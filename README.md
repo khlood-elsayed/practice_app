@@ -1,17 +1,32 @@
-# practice_project
+# practice_app
 
-A new Flutter project.
+A small Flutter app that fetches posts from the DummyJSON API and shows them in a scrollable list. Tapping any post opens a detail screen with the full text.
 
-## Getting Started
+## Screenshots
 
-This project is a starting point for a Flutter application.
+![List screen](screenshots/1.png)
 
-A few resources to get you started if this is your first Flutter project:
+![Detail screen](screenshots/2.png)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Features
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Fetches data from a REST API using the http package
+- Custom post cards built with Row and Container instead of the default ListTile
+- Detail screen for every post, opened with Navigator.push
+- Loading and error states
+
+## Built with
+
+- Flutter
+- Dart
+- http
+
+## Getting started
+
+flutter pub get
+
+flutter run
+
+## API
+
+Data from https://dummyjson.com/posts
